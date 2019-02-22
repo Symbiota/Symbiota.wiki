@@ -5,4 +5,4 @@ The central goal of this fork of the Symbiota code is to maintain a light weight
 Documentation index: 
 
 * Portal installation
-* Publishing occurrence data to GBIF
+* [Publishing occurrence data to GBIF](https://github.com/BioCache/Symbiota-light/wiki/Publishing-Occurrence-Data-to-GBIF)
