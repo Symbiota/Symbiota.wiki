@@ -16,9 +16,13 @@ Before a Symbiota portal instance can publish to GBIF, the portal manager needs 
 2) GBIF will ask you to create a new GBIF user account, which will be associated with your GBIF Symbiota Installation. Send the new login name to GBIF and request that they give the account the necessary permissions to create a new Symbiota GBIF Installation under the host from step #1. 
 3) Update the portal’s $DEFAULT_TITLE within the Symbiota configuration file (synbini.php), which will be used as the title of your GBIF installation. The default title is used within the <head> of your portal’s webpages. It’s also placed within your EML file of your DwC-Archive data files as the organizationName of the metadataProvider, and thus used by GBIF as the title of you GBIF installation page. 
 4) Within the config file, enter the login name, password, and the host organization key (format: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx) under the following variables. 
+
 	a. $GBIF_USERNAME = '';              //GBIF username which portal will use to publish
+
 	b. $GBIF_PASSWORD = '';              //GBIF password 
+
 	c. $GBIF_ORG_KEY = '';                  //GBIF organization key hosting the portal
+
 5) A new Symbiota Installation will be created once a dataset is published from the portal. After the installation is created, send GBIF a short description of the portal.
 
 
